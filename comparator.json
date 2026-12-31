@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EnergyBit.three",
+    "EnergyBit.two",
+    "EnergyBit.formula3",
+    "EnergyBit.formula2",
+    "EnergyBit.optimizer3",
+    "EnergyBit.optimizer2",
+    "EnergyBit.thresholds",
+    "EnergyBit.strict",
+    "EnergyBit.quarter",
+    "EnergyBit.common_pair",
+    "EnergyBit.criterion",
+    "EnergyBit.all_laws",
+    "EnergyBit.deterministic",
+    "EnergyBit.tradeoff",
+    "EnergyBit.rectangle",
+    "EnergyBit.quarter_tradeoff",
+    "EnergyBit.approximation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
