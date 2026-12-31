@@ -1,0 +1,41 @@
+{
+  "platform": "Windows x86-64",
+  "lean": "4.37.0",
+  "build_scope": "local trusted inputs, exported separately",
+  "inputs": {
+    "Challenge.lean": {
+      "compiled_sha256": "b0dd2706a3d6b2501c1f610768e45598c5968a6cb1cacdc02017281351decaeb",
+      "package_sha256": "a786f4540d223fd0bc86f61f2c1807b074c0e19ec13535cf82a934f88ba68053",
+      "normalized_text_matches": true
+    },
+    "Solution.lean": {
+      "compiled_sha256": "4e9f03d6793373e8d329c58d218fa317fc6fac79c67db995872c82b684d1aeb9",
+      "package_sha256": "045ff344a3219db704114682d0e65730bf239d325b7d781078b1a486f604b4cf",
+      "normalized_text_matches": true
+    },
+    "Light.lean": {
+      "compiled_sha256": "b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6",
+      "package_sha256": "b976d80d59ecf627b6385a1d04d4a1a95fcac50b7155efd9fe024c02ccf500a6",
+      "normalized_text_matches": true
+    },
+    "comparator.json": {
+      "compiled_sha256": "0f37b8abb72bc6a1924d625f43ef1907ec8407b5d96b225fdb72c0b3436e6ede",
+      "package_sha256": "d1b7aa3070fef50169ebfa680cf932e666525596a62dcf0d1c2e4b03415acaec",
+      "normalized_text_matches": true
+    }
+  },
+  "exports": {
+    "Challenge": {
+      "bytes": 70383808,
+      "sha256": "da08ad7fd35a7425ee84796318ffadcf7900bc13e3e11762d99a69668f0804f6"
+    },
+    "Solution": {
+      "bytes": 286496837,
+      "sha256": "c2d2aaf997c15dd1e2889e18536162c7ddc339fb88d5511b45d03a98ae13427a"
+    },
+    "Mismatch": {
+      "bytes": 70383904,
+      "sha256": "c6b68077b8f85a07f53f7f3ebe420416ce204afc41b9f2bb044ad9e31aa14779"
+    }
+  }
+}
